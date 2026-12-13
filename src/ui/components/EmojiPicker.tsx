@@ -1,5 +1,4 @@
 import { BaseEmoji, Picker } from 'emoji-mart'
-import 'emoji-mart/css/emoji-mart.css'
 import { useAppSelector } from '../../store/hooks'
 import { selectMode } from '../../store/themeSlice'
 
@@ -11,6 +10,8 @@ export default function EmojiPicker(props: Props) {
   return (
     <Picker
       theme={theme}
+      native={true}
+      perLine={7}
       showPreview={false}
       showSkinTones={false}
       onClick={props.onClick}
